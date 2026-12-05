@@ -21,7 +21,7 @@ plugins {
 
 android {
     namespace = "me.acardia.amalor"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
 
     androidResources {
         localeFilters += listOf("en", "ru", "zh-rCN")
